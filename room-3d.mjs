@@ -1,7 +1,7 @@
 import * as T from './vendor/three.module.min.js';
 import {CanvasVillageRenderer} from './room-3d-canvas.mjs';
 import {buildRoom,updateWalls,visibleObject,differenceId} from './room-3d-model.mjs';
-import {RoomRound,DIFFERENCES,formatTime} from './room-3d-state.mjs';
+import {RoomRound,DIFFERENCES,formatTime,fitCameraSpan} from './room-3d-state.mjs?v=3';
 const $=s=>document.querySelector(s),round=new RoomRound(),rooms=[],pointers=new Map(),ray=new T.Raycaster();
 const initial={yaw:.76,pitch:.7,zoom:1},view={...initial};let raf=0,soundOn=true,audio=null,multiGesture=false,pinchDistance=0;
 try{soundOn=localStorage.getItem('strange-room-sound')!=='off'}catch{}
@@ -15,7 +15,7 @@ function update(){
 }
 async function sound(correct){if(!soundOn)return;try{const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;audio??=new Audio();if(audio.state==='suspended')await audio.resume();const t=audio.currentTime;for(const [hz,delay] of (correct?[[660,0],[880,.1]]:[[170,0],[120,.1]])){const oscillator=audio.createOscillator(),gain=audio.createGain();oscillator.type=correct?'sine':'triangle';oscillator.frequency.value=hz;gain.gain.setValueAtTime(.001,t+delay);gain.gain.linearRampToValueAtTime(.06,t+delay+.015);gain.gain.exponentialRampToValueAtTime(.001,t+delay+.18);oscillator.connect(gain);gain.connect(audio.destination);oscillator.start(t+delay);oscillator.stop(t+delay+.2)}}catch{}}
 function soundLabel(){$('#sound').textContent='音效：'+(soundOn?'開':'關');$('#sound').setAttribute('aria-pressed',String(soundOn));$('#sound').setAttribute('aria-label',soundOn?'關閉音效':'開啟音效')}
-function cameraFor(room){const {camera,width,height}=room;const span=Math.max(9.5,10.9/(width/height))/view.zoom;camera.left=-span*(width/height)/2;camera.right=span*(width/height)/2;camera.top=span/2;camera.bottom=-span/2;camera.position.set(Math.sin(view.yaw)*Math.cos(view.pitch)*16,Math.sin(view.pitch)*16+1.1,Math.cos(view.yaw)*Math.cos(view.pitch)*16);camera.lookAt(0,1.1,0);camera.updateProjectionMatrix();camera.updateMatrixWorld();updateWalls(room,camera)}
+function cameraFor(room){const {camera,width,height}=room;const span=fitCameraSpan(width,height,view.zoom,view.pitch);camera.left=-span*(width/height)/2;camera.right=span*(width/height)/2;camera.top=span/2;camera.bottom=-span/2;camera.position.set(Math.sin(view.yaw)*Math.cos(view.pitch)*16,Math.sin(view.pitch)*16+1.1,Math.cos(view.yaw)*Math.cos(view.pitch)*16);camera.lookAt(0,1.1,0);camera.updateProjectionMatrix();camera.updateMatrixWorld();updateWalls(room,camera)}
 function paint(){raf=0;for(const room of rooms){cameraFor(room);room.renderer.render(room.scene,room.camera)}update()}
 function render(){if(!raf&&!document.hidden)raf=requestAnimationFrame(paint)}
 function resize(){for(const room of rooms){const rect=room.host.getBoundingClientRect();room.width=Math.max(1,rect.width);room.height=Math.max(1,rect.height);room.renderer.setSize(room.width,room.height,false)}render()}

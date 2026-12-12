@@ -25,3 +25,4 @@ export class RoomRound{
  hint(){const remaining=DIFFERENCES.filter(d=>!this.found.has(d.id));if(!remaining.length)return null;return remaining[this.hints++%remaining.length]}
 }
 export function formatTime(ms){const seconds=Math.floor(ms/1000);return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`}
+export function fitCameraSpan(width,height,zoom,pitch){const vertical=2*(2.6*Math.cos(pitch)+5.5*Math.sin(pitch))*1.06;return Math.max(9.8,vertical,11.8/(Math.max(1,width)/Math.max(1,height)))/zoom}
