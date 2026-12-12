@@ -10,3 +10,13 @@ header{min-height:64px;height:auto;padding-top:10px;padding-bottom:10px}.level-n
 
 .attempts{font-size:16px;line-height:1.5;white-space:nowrap;color:#e7d4ac;background:#2a2331;border:1px solid #74604f;padding:7px 11px;border-radius:3px}.attempts[data-warning=true]{color:#ffd1c3;border-color:#cc8978;background:#422a31}
 @media(max-width:700px){.attempts{font-size:15px;padding:6px 9px}.toolbar>div:first-child{width:100%}}
+
+/* Phone play: each picture gets the full width, with comparison by vertical scroll. */
+@media(max-width:700px){
+ .rooms,.square-level .rooms{grid-template-columns:minmax(0,1fr);max-width:none;width:100%;gap:22px}
+ .rooms figure{width:100%;min-width:0}
+ .scene{width:100%}.scene img{width:100%;height:auto}
+ .actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:6px}
+ .actions button{min-width:0;min-height:44px;padding:8px 4px;white-space:nowrap;line-height:1.4;font-size:15px}
+ figcaption{padding-top:5px;padding-bottom:8px}
+}
