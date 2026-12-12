@@ -9,7 +9,9 @@ const now=()=>performance.now();
 function announce(text){$('#message').textContent=text}
 function update(){
  $('#progress').textContent=`找到 ${round.found.size} / 5`;$('#attempts').textContent=`剩餘機會 ${5-round.mistakes} / 5`;$('#attempts').dataset.warning=String(round.mistakes===4);$('#timer').textContent=formatTime(round.elapsed(now()));
- $('#completion').hidden=round.found.size!==5;
+ const completion=$('#completion');
+ if(round.found.size===5&&!round.revealed&&!completion.dataset.shown){completion.dataset.shown='true';completion.showModal()}
+ if(round.found.size!==5){completion.close();delete completion.dataset.shown}
  if(round.found.size===5)$('#time-result').textContent=round.revealed?'已查看答案 · 本次不計完成成績':'完成用時 '+formatTime(round.elapsed(now()));
  $('#view-angle').textContent=`${Math.round(((view.yaw*180/Math.PI)%360+360)%360)}° · ${Math.round(view.zoom*100)}%`;
 }
@@ -45,6 +47,7 @@ try{
 $('#sound').onclick=()=>{soundOn=!soundOn;try{localStorage.setItem('strange-room-sound',soundOn?'on':'off')}catch{}soundLabel()};
 $('#hint').onclick=()=>{const d=round.hint();if(d)announce('線索：'+d.hint)};
 $('#answers').onclick=()=>{if(!round.reveal(now()))return;clearMarkers();$('#found-list').replaceChildren();DIFFERENCES.forEach((d,i)=>{const tag=document.createElement('span');tag.className='found-tag';tag.textContent=`${i+1} / ${d.answer}`;$('#found-list').append(tag);rooms.forEach(room=>marker(room,d.id,i+1))});announce('答案已標記；可以轉動房間查看。本次不計完成成績。');render();update()};
+$('#close-completion').onclick=()=>$('#completion').close();
 $('#reset').onclick=()=>reset();$('#again').onclick=()=>reset();
 $('#rotate-left').onclick=()=>{start();view.yaw-=Math.PI/6;render()};$('#rotate-right').onclick=()=>{start();view.yaw+=Math.PI/6;render()};$('#zoom-in').onclick=()=>{start();view.zoom=Math.min(2.1,view.zoom+.15);render()};$('#zoom-out').onclick=()=>{start();view.zoom=Math.max(.8,view.zoom-.15);render()};$('#reset-view').onclick=()=>{Object.assign(view,initial);render()};
 setInterval(()=>{if(!document.hidden)update()},500);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});window.addEventListener('pageshow',resize);soundLabel();update();
