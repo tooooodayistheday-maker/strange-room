@@ -30,3 +30,7 @@ node test-game.cjs --level3
 目前不包含共享排行榜、不儲存玩家個資、不自動發文。音效偏好僅保存在玩家的瀏覽器。
 
 正式網域規劃： https://room.tooooodayistheday.com/
+
+## 網站分析
+
+全站HTML已安裝 Google Tag Manager 容器 `GTM-W5NCLMT8`，載入於head且每頁只載入一次。GA4量測與觸發條件由容器的已發布設定管理；網站程式不另加入重複的GA4 config。

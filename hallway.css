@@ -19,3 +19,9 @@
 @media(hover:none){.room-card.is-lit .sconce{border-color:#ecd3a7;background:linear-gradient(#bda477,#70542e 55%,#f5db9e);box-shadow:0 0 24px 8px #edc6802e,0 7px 40px #f8d58a4d}.room-card.is-lit .sconce:before{background:#ffedbc;opacity:1}.room-card.is-lit .sconce:after{opacity:1}.room-card.is-lit .door-leaf img{filter:brightness(1) saturate(1)}}
 @media(max-width:700px){.sconce{width:76px;height:17px;margin-bottom:24px}.sconce:after{width:200px;height:180px}}
 @media(prefers-reduced-motion:reduce){.sconce,.sconce:before,.sconce:after,.door-leaf img{transition:none}}
+
+/* Soft radial light: transparent curved edges instead of a rectangular beam. */
+.room-track{padding-top:58px}
+.sconce:after{top:-42px;width:360px;height:244px;border-radius:50%;background:radial-gradient(ellipse 155px 105px at 50% 28%,#ffe8b95c 0%,#f4d28d2e 27%,#e2ba7114 48%,transparent 76%);mask-image:radial-gradient(ellipse at center,#000 12%,transparent 72%);-webkit-mask-image:radial-gradient(ellipse at center,#000 12%,transparent 72%);filter:blur(6px)}
+.room-card:hover .door-frame,.room-card:focus-within .door-frame{box-shadow:0 14px 35px #0009,inset 0 0 0 3px #131016}
+@media(max-width:700px){.room-track{padding-top:54px}.sconce:after{top:-39px;width:300px;height:218px;background:radial-gradient(ellipse 130px 94px at 50% 28%,#ffe8b95c 0%,#f4d28d2e 27%,#e2ba7114 48%,transparent 76%)}}
