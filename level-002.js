@@ -1,0 +1,10 @@
+globalThis.ROOM={
+ original:'assets/student-a.png',edited:'assets/student-b.png',
+ differences:[
+  {id:'clock',x:21.5,y:13.1,w:13,h:21,location:'時鐘',hint:'每天提醒你時間的東西，換了一圈顏色。',answer:'時鐘外框的顏色不同',clip:[237,35,188,198]},
+  {id:'bottle',x:10.1,y:58,w:6,h:22,location:'水壺',hint:'補充水分之前，先看看桌上的那個容器。',answer:'桌上的水壺變色了',clip:[112,486,88,220]},
+  {id:'bag',x:41,y:79,w:16,h:34,location:'書包',hint:'今天帶回家的東西，外表和剛才不太一樣。',answer:'地上的書包顏色不同',clip:[508,638,237,339]},
+  {id:'pillow',x:90,y:53,w:17,h:22,location:'抱枕',hint:'休息時靠著的那一塊，換了心情。',answer:'床上的抱枕變色了',clip:[1262,439,250,213]},
+  {id:'moon',x:88.7,y:19.5,w:8,h:12,location:'月亮相片',hint:'同一片夜空，月亮今天好像沒吃飽。',answer:'畫裡的滿月變成彎月',clip:[1301,143,121,110]}
+ ]
+};

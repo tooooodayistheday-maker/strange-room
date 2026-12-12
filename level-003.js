@@ -1,0 +1,10 @@
+globalThis.ROOM={width:1254,height:1254,
+ original:'assets/collector-a.png',edited:'assets/collector-b.png',
+ differences:[
+  {id:'bow',x:17,y:10.5,w:7,h:6,location:'領結',hint:'有位住在高處的收藏，悄悄換了正式服裝。',answer:'櫃子上方小熊的領結顏色不同',clip:[177,111,72,43]},
+  {id:'hat',x:74.4,y:17.3,w:9,h:9,location:'毛帽',hint:'有一位怕冷的房客，帽子好像不太一樣。',answer:'小熊的毛帽顏色不同',clip:[882,173,102,84]},
+  {id:'ear',x:29.7,y:36.5,w:8,h:8,location:'兔耳',hint:'長長的耳朵，今天不一定站得那麼直。',answer:'櫃子裡兔子的一隻耳朵彎了',clip:[320,425,96,81]},
+  {id:'scarf',x:17.4,y:78.9,w:14,h:15,location:'圍巾',hint:'床邊的那一位，把保暖的配件換了顏色。',answer:'床上小熊的圍巾顏色不同',clip:[132,912,171,164]},
+  {id:'heart',x:84.7,y:79.8,w:12,h:12,location:'抱著的玩具',hint:'有位小熊懷裡，藏著一個不同的心意。',answer:'小熊抱的星星變成愛心',clip:[997,938,129,126]}
+ ]
+};

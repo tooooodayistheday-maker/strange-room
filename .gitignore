@@ -1,0 +1,9 @@
+# Unused prototype images are retained locally, not deployed.
+assets/farm-*.png
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+__pycache__/
+node_modules/
