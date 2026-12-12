@@ -34,3 +34,15 @@ node test-game.cjs --level3
 ## 網站分析
 
 全站HTML已安裝 Google Tag Manager 容器 `GTM-W5NCLMT8`，載入於head且每頁只載入一次。GA4量測與觸發條件由容器的已發布設定管理；網站程式不另加入重複的GA4 config。
+
+## 第四關：同步旋轉的立體房間
+
+`level-004.html` 使用真實3D模型，拖曳任一畫面同步旋轉、滾輪/雙指縮放。桌機左右、手機上下。旋轉和拖曳不會扣失誤；拖曳或點選起算時間，點錯5次重設進度與時間。可從視角控制列左右轉動、縮放、重設視角，亦可用鍵盤WASD移動準星、Enter點選。
+
+Three.js程式與MIT授權包含在 `vendor/`，不依賴外部CDN。沿用既有四季小鎮的Three.js與Canvas相容渲染方式，但不改動原網站。WebGL無法使用時改用Canvas投影同一組3D幾何。僅互動或調整尺寸時重繪，像素比例上限1.4、陰影512，以減少手機負擔。
+
+封面為AI生成的概念圖，實際關卡使用程式建立的可旋轉模型。使用本機HTTP服務測試ES modules；單純file網址可能無法執行立體關卡。
+
+```sh
+node --test test-room-3d.mjs
+```
