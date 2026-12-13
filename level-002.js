@@ -1,5 +1,5 @@
 globalThis.ROOM={
- original:'assets/student-a.png',edited:'assets/student-b.png',
+ original:'assets/student-a.webp',edited:'assets/student-edits.webp',
  differences:[
   {id:'clock',x:21.5,y:13.1,w:13,h:21,location:'時鐘',hint:'每天提醒你時間的東西，換了一圈顏色。',answer:'時鐘外框的顏色不同',clip:[237,35,188,198]},
   {id:'bottle',x:10.1,y:58,w:6,h:22,location:'水壺',hint:'補充水分之前，先看看桌上的那個容器。',answer:'桌上的水壺變色了',clip:[112,486,88,220]},

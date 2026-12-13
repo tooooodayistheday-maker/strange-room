@@ -15,3 +15,5 @@ for ident,clip,answer,hint in regions:
  diffs.append(dict(id=ident,x=(x+w/2)/1536*100,y=(y+h/2)/1024*100,w=w/1536*100,h=h/1024*100,location='玩具投在牆上的影子',answer=answer,hint=hint,clip=clip))
 config=dict(width=1536,height=1024,original='assets/shadow-charcoal-a.png',edited='assets/shadow-charcoal-b.png',differences=diffs)
 (root/'level-005.js').write_text('globalThis.ROOM = '+json.dumps(config,ensure_ascii=False)+';\n',encoding='utf-8')
+import runpy
+runpy.run_path(str(root/'optimize-images.py'), run_name='__main__')

@@ -1,5 +1,5 @@
 globalThis.ROOM={width:1254,height:1254,
- original:'assets/collector-a.png',edited:'assets/collector-b.png',
+ original:'assets/collector-a.webp',edited:'assets/collector-edits.webp',
  differences:[
   {id:'bow',x:17,y:10.5,w:7,h:6,location:'領結',hint:'有位住在高處的收藏，悄悄換了正式服裝。',answer:'櫃子上方小熊的領結顏色不同',clip:[177,111,72,43]},
   {id:'hat',x:74.4,y:17.3,w:9,h:9,location:'毛帽',hint:'有一位怕冷的房客，帽子好像不太一樣。',answer:'小熊的毛帽顏色不同',clip:[882,173,102,84]},

@@ -14,3 +14,5 @@ for ident,clip,answer,hint,location in regions:
  diffs.append(dict(id=ident,x=(x+w/2)/1536*100,y=(y+h/2)/1024*100,w=w/1536*100,h=h/1024*100,clip=clip,answer=answer,hint=hint,location=location))
 config=dict(width=1536,height=1024,original='assets/anime-room-a.png',edited='assets/anime-room-b.png',differences=diffs)
 (Path(__file__).parent/'level-006.js').write_text('globalThis.ROOM = '+json.dumps(config,ensure_ascii=False)+';\n',encoding='utf-8')
+import runpy
+runpy.run_path(str(Path(__file__).parent/'optimize-images.py'), run_name='__main__')

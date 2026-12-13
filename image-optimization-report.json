@@ -1,0 +1,42 @@
+[
+  {
+    "level": "001",
+    "width": 1536,
+    "height": 1024,
+    "before_bytes": 6369735,
+    "after_bytes": 866574,
+    "reduction_percent": 86.4
+  },
+  {
+    "level": "002",
+    "width": 1536,
+    "height": 1024,
+    "before_bytes": 4402065,
+    "after_bytes": 513848,
+    "reduction_percent": 88.3
+  },
+  {
+    "level": "003",
+    "width": 1254,
+    "height": 1254,
+    "before_bytes": 6071890,
+    "after_bytes": 704492,
+    "reduction_percent": 88.4
+  },
+  {
+    "level": "005",
+    "width": 1536,
+    "height": 1024,
+    "before_bytes": 4938458,
+    "after_bytes": 522600,
+    "reduction_percent": 89.4
+  },
+  {
+    "level": "006",
+    "width": 1536,
+    "height": 1024,
+    "before_bytes": 6255607,
+    "after_bytes": 931750,
+    "reduction_percent": 85.1
+  }
+]
