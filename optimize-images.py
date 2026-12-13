@@ -72,6 +72,8 @@ def build():
         text = re.sub(r'src="((?:level-00[2356]|game)\.js)(?:\?[^"]*)?"', r'src="\1?v=20261213-webp"', text)
         path.write_text(text, encoding='utf-8')
     (ROOT / 'image-optimization-report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
+    from website_seo import build as build_seo
+    build_seo(ROOT)
     print(json.dumps(report))
 
 if __name__ == '__main__':
