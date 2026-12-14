@@ -20,3 +20,8 @@ header{min-height:64px;height:auto;padding-top:10px;padding-bottom:10px}.level-n
  .actions button{min-width:0;min-height:44px;padding:8px 4px;white-space:nowrap;line-height:1.4;font-size:15px}
  figcaption{padding-top:5px;padding-bottom:8px}
 }
+/* Keep the comparison covered from the initial HTML until every layer is decoded. */
+.rooms[data-scenes-loading] .scene>img,.rooms[data-scenes-loading] .edit-overlay{visibility:hidden}
+.rooms[data-scenes-loading] .scene{cursor:wait;pointer-events:none}
+.rooms[data-scenes-loading] .scene::after{content:'房間圖片準備中…';position:absolute;inset:0;display:grid;place-items:center;color:#d8c8ad;background:#201b26;font:16px/1.6 Arial,'Microsoft JhengHei',sans-serif}
+.rooms[data-scenes-loading="error"] .scene::after{content:'圖片載入失敗，請重新整理';cursor:default}
