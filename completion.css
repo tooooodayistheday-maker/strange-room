@@ -1,0 +1,12 @@
+/* Native dialog occupies the top layer: never hidden below the game or footer. */
+dialog.completion[hidden],dialog.completion:not([open]){display:none!important}
+dialog.completion[open]{position:fixed;inset:0;margin:auto;width:min(520px,calc(100% - 32px));max-height:calc(100svh - 32px);overflow:auto;box-sizing:border-box;padding:38px 28px 28px;border:1px solid #c4a874;border-radius:16px;background:#292232;color:#f7ecd7;text-align:center;box-shadow:0 24px 90px #0009}
+dialog.completion::backdrop{background:rgb(12 9 18 / 68%);backdrop-filter:blur(3px)}
+dialog.completion h2{font-size:clamp(25px,4vw,32px);line-height:1.45;margin:8px 0 12px}
+dialog.completion .time-result{font-size:23px;margin:18px 0;color:#e9cf9e}
+dialog.completion .finish-actions{display:grid;gap:12px;margin-top:20px}
+dialog.completion .finish-actions a,dialog.completion .finish-actions button{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 16px;margin:0;border:1px solid #a99472;border-radius:7px;font:600 17px/1.5 Arial,'Microsoft JhengHei',sans-serif;color:#f7ecd7;background:#362d41;text-decoration:none}
+dialog.completion .finish-actions .next-level{background:#e2c892;color:#251e30}
+dialog.completion .completion-dismiss{position:absolute;right:8px;top:6px;width:44px;height:44px;padding:0;margin:0;border:0;background:transparent;color:#f7ecd7;font:30px/1 Arial;display:grid;place-items:center}
+dialog.completion :focus-visible{outline:3px solid #f5d898;outline-offset:3px}
+@media(max-width:600px){dialog.completion[open]{padding:36px 20px 20px}dialog.completion .finish-actions{gap:9px}}

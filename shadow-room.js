@@ -1,10 +1,4 @@
-// Reuse the established timer/sound/five-miss game, promote its result to a modal.
-const resultDialog=document.querySelector('#completion');
-const resultObserver=new MutationObserver(()=>{
- if(!resultDialog.hidden&&!solutionShown&&!resultDialog.open)resultDialog.showModal();
- if(resultDialog.hidden&&resultDialog.open)resultDialog.close();
-});
-resultObserver.observe(resultDialog,{attributes:true,attributeFilter:['hidden']});
+// Completion is handled by the shared game.js modal; retain keyboard aiming here.
 document.querySelectorAll('.scene').forEach((scene,i)=>{
  scene.tabIndex=0;scene.setAttribute('role','group');scene.setAttribute('aria-label',`${document.body.dataset.roomLabel||'影子房間'} ${i?'B':'A'}，用方向鍵移動準星，Enter 選擇`);
  let x=50,y=45;const cursor=document.createElement('span');cursor.className='mark';cursor.style.cssText='left:50%;top:45%;width:4%;pointer-events:none;display:none';cursor.textContent='＋';scene.append(cursor);
