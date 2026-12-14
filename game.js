@@ -28,7 +28,6 @@ const completionClose=document.createElement('button');completionClose.className
 const completionActions=document.createElement('div');completionActions.className='finish-actions';
 const nextRoom=completion.querySelector('.next-level');if(nextRoom){nextRoom.textContent='下一個房間 →';completionActions.append(nextRoom)}
 completionActions.append($('#again'));
-const replayRoom=document.createElement('button');replayRoom.type='button';replayRoom.textContent='重新挑戰這間房';completionActions.append(replayRoom);
 const hallway=document.createElement('a');hallway.href='index.html';hallway.textContent='回到走廊';completionActions.append(hallway);
 completion.querySelectorAll('a[href="index.html"]').forEach(a=>a.remove());completion.append(completionActions);
 let completionReturnFocus=null;
@@ -36,7 +35,6 @@ function closeCompletion(){if(completion.open)completion.close();completion.hidd
 function showCompletion(){completionReturnFocus=document.activeElement;completion.hidden=false;completion.querySelector('h2').textContent=solutionShown?'五處不同，已為你圈出。':'5 個不同，都找到了。';if(!completion.open)completion.showModal();(nextRoom||$('#again')).focus({preventScroll:true})}
 completionClose.onclick=closeCompletion;
 completion.addEventListener('close',()=>{completion.hidden=true;const target=completionReturnFocus?.isConnected&&completionReturnFocus!==document.body?completionReturnFocus:$('#scene-a');if(!target.hasAttribute('tabindex')&&target.matches('.scene'))target.tabIndex=-1;target.focus({preventScroll:true})});
-replayRoom.onclick=()=>{reset();$('.game').scrollIntoView({block:'start'})};
 let soundOn=true,audio;
 try{soundOn=localStorage.getItem('strange-room-sound')!=='off'}catch{}
 function soundLabel(){const b=$('#sound');b.textContent='音效：'+(soundOn?'開':'關');b.setAttribute('aria-pressed',String(soundOn));b.setAttribute('aria-label',soundOn?'關閉音效':'開啟音效')}
