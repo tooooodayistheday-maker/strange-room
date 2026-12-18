@@ -38,5 +38,13 @@
     "before_bytes": 6255607,
     "after_bytes": 931750,
     "reduction_percent": 85.1
+  },
+  {
+    "level": "007",
+    "width": 1536,
+    "height": 1024,
+    "before_bytes": 6212995,
+    "after_bytes": 776968,
+    "reduction_percent": 87.5
   }
 ]
