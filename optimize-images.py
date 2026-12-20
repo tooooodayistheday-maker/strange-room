@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'assets'
 LEVELS = [('001', 'room', 'game.js'), ('002', 'student', 'level-002.js'),
           ('003', 'collector', 'level-003.js'),
-          ('005', 'shadow-charcoal', 'level-005.js'), ('006', 'anime-room', 'level-006.js'), ('007', 'observatory', 'level-007.js'), ('008', 'tailor', 'level-008.js')]
+          ('005', 'shadow-charcoal', 'level-005.js'), ('006', 'anime-room', 'level-006.js'), ('007', 'observatory', 'level-007.js'), ('008', 'tailor', 'level-008.js'), ('009', 'block-room', 'level-009.js')]
 
 def build():
     report = []
@@ -69,7 +69,7 @@ def build():
                 text = text.replace(f'<img src="assets/{stem}-edits.webp"', f'<img src="assets/{stem}-a.webp"')
             text = re.sub(r'<img\b([^>]*?)>', lambda m: m.group(0) if 'decoding=' in m.group(0) else '<img'+m.group(1)+' decoding="async">', text)
         # Bust cached config/game files when asset URLs change.
-        text = re.sub(r'src="((?:level-00[235678]|game)\.js)(?:\?[^"]*)?"', r'src="\1?v=20261219-webp"', text)
+        text = re.sub(r'src="((?:level-00[2356789]|game)\.js)(?:\?[^"]*)?"', r'src="\1?v=20261220-webp"', text)
         path.write_text(text, encoding='utf-8')
     (ROOT / 'image-optimization-report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
     from website_seo import build as build_seo
