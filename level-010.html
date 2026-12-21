@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W5NCLMT8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171627"><title>雪人躲哪裡？｜這個房間，有點不對 010</title><link rel="stylesheet" href="winter/style.css"><link rel="stylesheet" href="time-limit.css?v=20261221"><script src="round-clock.js?v=20261220"></script><!-- SEO-META-START --><link rel="canonical" href="https://room.tooooodayistheday.com/level-010.html"><meta name="description" content="轉一轉雪地小鎮，用放大鏡找出六隻躲起來的小雪人。"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="這個房間，有點不對"><meta property="og:title" content="雪人躲哪裡？｜這個房間，有點不對 010"><meta property="og:description" content="轉一轉雪地小鎮，用放大鏡找出六隻躲起來的小雪人。"><meta property="og:url" content="https://room.tooooodayistheday.com/level-010.html"><meta property="og:image" content="https://room.tooooodayistheday.com/assets/seo-cover.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="雪人躲哪裡？｜這個房間，有點不對 010"><meta name="twitter:description" content="轉一轉雪地小鎮，用放大鏡找出六隻躲起來的小雪人。"><meta name="twitter:image" content="https://room.tooooodayistheday.com/assets/seo-cover.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://room.tooooodayistheday.com/level-010.html#content", "url": "https://room.tooooodayistheday.com/level-010.html", "name": "雪人躲哪裡？｜這個房間，有點不對 010", "headline": "雪人躲哪裡？｜這個房間，有點不對 010", "description": "轉一轉雪地小鎮，用放大鏡找出六隻躲起來的小雪人。", "inLanguage": "zh-Hant", "image": "https://room.tooooodayistheday.com/assets/seo-cover.png", "isPartOf": {"@type": "WebSite", "@id": "https://room.tooooodayistheday.com/#website", "name": "這個房間，有點不對", "url": "https://room.tooooodayistheday.com/"}, "publisher": {"@type": "Organization", "name": "日常的非常好奇", "url": "https://tooooodayistheday.com/"}}</script><!-- SEO-META-END --></head>
+<body class="stage-game stage-winter is-dark">
+<main class="card" aria-label="雪人躲哪裡">
+<div class="painted-sky" aria-hidden="true"></div>
+<div id="stage" role="region" aria-label="3D 雪地小鎮。拖曳旋轉、雙指縮放。"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="masthead">
+<div><a class="gamehome eyebrow" href="index.html">這個房間，有點不對 · 010 / 回到走廊</a><h1>雪人<br>躲哪裡？</h1><p class="intro">我在雪地散步，遇到六隻走丟的雪人。<br>限時一分鐘，轉一轉小鎮，把牠們找回來。</p></div>
+<div class="counter"><p>找到雪人</p><div><strong id="count">0</strong><span> / 6</span></div><ol id="indicators" aria-hidden="true"></ol><span id="timer" class="timer" role="timer">01:00</span><span id="attempts">剩餘機會 5 / 5</span></div>
+</header>
+<div class="view-tools" aria-label="視角"><button id="zoomout" aria-label="縮小">−</button><button id="zoomin" aria-label="放大">＋</button><button id="turn-left" aria-label="向左旋轉">↶</button><button id="turn-right" aria-label="向右旋轉">↷</button><button id="recenter" aria-label="回到起始視角">◎</button></div>
+<section class="bottom" aria-label="遊戲操作">
+<p id="status" class="status" role="status" aria-live="polite">拖曳旋轉、雙指縮放；有兩隻要先點燈才會出現。</p>
+<div class="tools">
+<button id="magnify" type="button" aria-pressed="false">⌕ 放大鏡</button><button id="map" type="button">線索</button><button id="challenge" type="button">一分鐘挑戰</button><button id="sound" type="button" aria-pressed="true">♪ 音效</button><button id="reset" type="button">重玩</button><button id="read" type="button" hidden>入口線索</button>
+</div>
+</section>
+</main>
+<dialog id="houses" aria-labelledby="clue-title"><article><header><p class="eyebrow">SNOWFOLK FIELD NOTES</p><h2 id="clue-title">雪人的線索</h2><p>不知道從哪找？選一隻看線索，不會直接揭曉位置。</p></header><div id="house-list"></div><p id="hint" aria-live="polite"></p><button data-close="houses" type="button">回到小鎮</button></article></dialog>
+<dialog id="wish" aria-labelledby="result-title"><article class="letter"><p class="eyebrow">A LETTER FROM THE VILLAGE</p><h2 id="result-title">六隻都回來了！</h2><p id="result-copy"></p><button id="win-retry" type="button">再玩一次</button><a class="result-hall" href="index.html">回到走廊</a></article></dialog>
+<p class="keyboard-note">拖曳旋轉、雙指縮放；鍵盤方向鍵轉動，WASD 移動準星，空白鍵點選，Enter 查看線索。</p><script type="module" src="winter/village.js?v=20261221"></script>
+</body></html>
