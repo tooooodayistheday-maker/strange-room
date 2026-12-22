@@ -29,7 +29,7 @@ def build(root):
         category = meta.get_text(" ", strip=True) if meta else "房間探索"
         image = card.select_one("img")
         history = subprocess.run(["git", "-C", str(root), "log", "--follow", "--format=%aI", "--", page.name], capture_output=True, text=True, check=True).stdout.splitlines()
-        published = history[-1][:10] if history else old.get(ident, {}).get("published_date", clock[:10])
+        published = old.get(ident, {}).get("published_date") or (history[-1][:10] if history else clock[:10])
         source = page.read_text("utf-8")
         snow = "winter/" in source
         is_3d = snow or "room-3d.mjs" in source
