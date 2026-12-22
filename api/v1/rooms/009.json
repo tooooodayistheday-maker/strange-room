@@ -1,0 +1,15 @@
+{
+  "id": "009",
+  "number": 9,
+  "title": "雨夜的方塊遊戲房",
+  "summary": "方塊不停落下，房裡的五個不同卻一直都在。",
+  "category": "動態街機 / 雨夜房間",
+  "game_type": "spot_difference",
+  "target_count": 5,
+  "time_limit_seconds": 60,
+  "max_mistakes": 5,
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/block-room-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-009.html",
+  "published_date": "2026-12-20",
+  "updated_at": "2026-12-22T11:53:54+08:00"
+}

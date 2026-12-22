@@ -176,4 +176,7 @@ Search Console 的帳號驗證、網站地圖提交及索引結果仍須從該�
 ''')
  return {'site':key,'domain':base,'pages':len(docs),'readable_articles':len(info)}
 
-if __name__=='__main__':print(json.dumps(build(Path(sys.argv[1] if len(sys.argv)>1 else '.')),ensure_ascii=False))
+if __name__=='__main__':
+ from build_api import build as build_room_api
+ build_room_api(Path(sys.argv[1] if len(sys.argv)>1 else '.'))
+ print(json.dumps(build(Path(sys.argv[1] if len(sys.argv)>1 else '.')),ensure_ascii=False))

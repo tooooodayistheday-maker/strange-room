@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大家來找碴 API 串接文件</title><link rel="canonical" href="https://room.tooooodayistheday.com/api-docs.html"><style>body{max-width:900px;margin:40px auto;padding:0 22px;background:#171627;color:#f7f3e8;font:18px/1.8 system-ui}a{color:#d5ef70;overflow-wrap:anywhere}pre{padding:18px;background:#292333;white-space:pre-wrap;overflow-wrap:anywhere}td,th{padding:10px;border-bottom:1px solid #68616f;text-align:left}a:focus-visible{outline:3px solid #d5ef70}table{width:100%;border-collapse:collapse}</style></head><body><main><nav><a href="index.html">回到走廊</a></nav><h1>大家來找碴 API</h1><p>「這個房間，有點不對」的公開唯讀關卡目錄。外部平台可透過 GET 取得遊戲介紹，再將讀者導向遊戲。此版本不需金鑰、不提供答案座標、不記錄或提交玩家成績。</p><h2>網址與格式</h2><p>Base URL：<code>https://room.tooooodayistheday.com/api/v1/</code>。這是 GitHub Pages 靜態 JSON，路徑必須包含 .json；Content-Type 為 application/json（文字內容以 UTF-8 編碼）。</p><table><tr><th>GET 路徑</th><th>用途</th></tr><tr><td><a href="api/v1/rooms.json">rooms.json</a></td><td>全部關卡，由編號大到小</td></tr><tr><td><a href="api/v1/rooms/001.json">rooms/001.json</a></td><td>指定關卡；id 保留三位數字</td></tr><tr><td><a href="api/v1/rooms/latest.json">rooms/latest.json</a></td><td>最新關卡，直接回傳物件</td></tr><tr><td><a href="api/v1/categories.json">categories.json</a></td><td>分類及各分類關卡數</td></tr></table><h2>請求範例</h2><pre>curl https://room.tooooodayistheday.com/api/v1/rooms.json</pre><h2>清單回應</h2><pre>{
+  &quot;data&quot;: [
+    {
+      &quot;id&quot;: &quot;010&quot;,
+      &quot;number&quot;: 10,
+      &quot;title&quot;: &quot;雪人躲哪裡？&quot;,
+      &quot;summary&quot;: &quot;轉到小鎮的另一面，點亮燈，把雪人找回來。&quot;,
+      &quot;category&quot;: &quot;立體探索 / 冬日小鎮&quot;,
+      &quot;game_type&quot;: &quot;hidden_objects_3d&quot;,
+      &quot;target_count&quot;: 6,
+      &quot;time_limit_seconds&quot;: 60,
+      &quot;max_mistakes&quot;: 5,
+      &quot;thumbnail_url&quot;: &quot;https://room.tooooodayistheday.com/assets/snow-village-thumb.webp&quot;,
+      &quot;url&quot;: &quot;https://room.tooooodayistheday.com/level-010.html&quot;,
+      &quot;published_date&quot;: &quot;2026-12-21&quot;,
+      &quot;updated_at&quot;: &quot;2026-12-22T11:53:54+08:00&quot;
+    }
+  ],
+  &quot;next_cursor&quot;: null,
+  &quot;total&quot;: 10
+}</pre><h2>欄位</h2><p>id：固定三位數字字串；number：數字編號；title：名稱；summary：介紹；category：沿用走廊分類；game_type：spot_difference 或 hidden_objects_3d；target_count：目標數量；time_limit_seconds：限時秒數；max_mistakes：可點錯次數；thumbnail_url：公開縮圖；url：遊玩網址；published_date：關卡檔案首次 Git 紀錄日期；updated_at：API 欄位最後異動的含時區 ISO 時間。日期不是 Threads 發文日期。分類回應提供 id、title、count。</p><h2>更新與限制</h2><p>清單使用 {"data": [...], "next_cursor": null, "total": 10} 格式，total 以實際回應為準。第一版一次回傳所有資料，不支援 cursor、limit、q、category 等伺服器查詢；請在呼叫端篩選或隨機抽取。不存在的路徑回傳 GitHub Pages 的 HTML 404，不是統一 JSON 錯誤。</p><p>新增關卡、更新走廊後，執行 <code>python website_seo.py .</code> 會同步匯出 API，與網站一起發布。重建相同資料不改 updated_at。資料受 GitHub Pages 部署與快取影響；建議整合平台快取 15 分鐘，避免高頻輪詢。這不是即時排行榜或遊戲後端，也尚未加入需要金鑰的動態 API 層。</p></main></body></html>

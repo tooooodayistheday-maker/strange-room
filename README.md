@@ -46,3 +46,10 @@ Three.js程式與MIT授權包含在 `vendor/`，不依賴外部CDN。沿用既�
 ```sh
 node --test test-room-3d.mjs
 ```
+
+
+## 公開關卡 API
+
+串接文件：https://room.tooooodayistheday.com/api-docs.html
+
+執行 `python website_seo.py .` 會同步呼叫 `build_api.py`，從走廊的已發布關卡匯出 `api/v1/rooms.json`、單關 JSON、latest 與分類。僅匯出公開介紹與規則，不含答案或玩家資料。獨立重建：`python build_api.py`；驗證：`python test-api.py`。靜態版無金鑰、分頁與即時查詢。

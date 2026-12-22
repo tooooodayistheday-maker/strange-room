@@ -1,0 +1,15 @@
+{
+  "id": "002",
+  "number": 2,
+  "title": "高中生放學後的房間",
+  "summary": "作業還沒開始，櫃子裡的山丘已經放晴。",
+  "category": "放學日常 / 寫實",
+  "game_type": "spot_difference",
+  "target_count": 5,
+  "time_limit_seconds": 60,
+  "max_mistakes": 5,
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/student-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-002.html",
+  "published_date": "2026-12-12",
+  "updated_at": "2026-12-22T11:53:54+08:00"
+}

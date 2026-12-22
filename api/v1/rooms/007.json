@@ -1,0 +1,15 @@
+{
+  "id": "007",
+  "number": 7,
+  "title": "星象觀測者的房間",
+  "summary": "窗外滿天星，房裡也藏著五個小祕密。",
+  "category": "星夜觀測 / 閣樓奇想",
+  "game_type": "spot_difference",
+  "target_count": 5,
+  "time_limit_seconds": 60,
+  "max_mistakes": 5,
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/observatory-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-007.html",
+  "published_date": "2026-12-18",
+  "updated_at": "2026-12-22T11:53:54+08:00"
+}
