@@ -1,0 +1,15 @@
+{
+  "id": "012",
+  "number": 12,
+  "title": "深夜電台的房間",
+  "summary": "節目還沒開播，窗外的浮島已經收到訊號。",
+  "category": "聲音日常 / 寫實",
+  "game_type": "spot_difference",
+  "target_count": 5,
+  "time_limit_seconds": 60,
+  "max_mistakes": 5,
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/radio-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-012.html",
+  "published_date": "2026-12-23",
+  "updated_at": "2026-12-23T15:07:57+08:00"
+}

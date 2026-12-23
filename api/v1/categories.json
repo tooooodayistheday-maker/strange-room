@@ -51,11 +51,16 @@
       "count": 1
     },
     {
+      "id": "聲音日常 / 寫實",
+      "title": "聲音日常 / 寫實",
+      "count": 1
+    },
+    {
       "id": "針線日常 / 手作房間",
       "title": "針線日常 / 手作房間",
       "count": 1
     }
   ],
   "next_cursor": null,
-  "total": 11
+  "total": 12
 }
