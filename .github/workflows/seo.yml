@@ -15,6 +15,7 @@ jobs:
           python-version: '3.12'
       - run: pip install beautifulsoup4==4.14.3
       - run: python test-api.py
+      - run: node test-lapland.mjs
       - run: python website_seo.py .
       - name: Verify generated metadata is current
         run: |

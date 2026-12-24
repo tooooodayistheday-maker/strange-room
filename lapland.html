@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>芬蘭聖誕村｜走進雪夜，找出五處不同・大家來找碴</title>
+
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="time-limit.css"><link rel="stylesheet" href="lapland/play.css">
+<script src="round-clock.js" defer></script>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W5NCLMT8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+<!-- SEO-META-START --><link rel="canonical" href="https://room.tooooodayistheday.com/lapland.html"><meta name="description" content="在想像中的芬蘭聖誕村散步。穿過雪地廣場、走進聖誕郵局，再上極光觀測台。原地切換 A 與 B，找出每關五處不同。可自由漫遊或挑戰一分鐘。"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="這個房間，有點不對"><meta property="og:title" content="芬蘭聖誕村｜走進雪夜，找出五處不同・大家來找碴"><meta property="og:description" content="在想像中的芬蘭聖誕村散步。穿過雪地廣場、走進聖誕郵局，再上極光觀測台。原地切換 A 與 B，找出每關五處不同。可自由漫遊或挑戰一分鐘。"><meta property="og:url" content="https://room.tooooodayistheday.com/lapland.html"><meta property="og:image" content="https://room.tooooodayistheday.com/assets/seo-cover.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="芬蘭聖誕村｜走進雪夜，找出五處不同・大家來找碴"><meta name="twitter:description" content="在想像中的芬蘭聖誕村散步。穿過雪地廣場、走進聖誕郵局，再上極光觀測台。原地切換 A 與 B，找出每關五處不同。可自由漫遊或挑戰一分鐘。"><meta name="twitter:image" content="https://room.tooooodayistheday.com/assets/seo-cover.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://room.tooooodayistheday.com/lapland.html#content", "url": "https://room.tooooodayistheday.com/lapland.html", "name": "芬蘭聖誕村｜走進雪夜，找出五處不同・大家來找碴", "headline": "芬蘭聖誕村｜走進雪夜，找出五處不同・大家來找碴", "description": "在想像中的芬蘭聖誕村散步。穿過雪地廣場、走進聖誕郵局，再上極光觀測台。原地切換 A 與 B，找出每關五處不同。可自由漫遊或挑戰一分鐘。", "inLanguage": "zh-Hant", "image": "https://room.tooooodayistheday.com/assets/seo-cover.png", "isPartOf": {"@type": "WebSite", "@id": "https://room.tooooodayistheday.com/#website", "name": "這個房間，有點不對", "url": "https://room.tooooodayistheday.com/"}, "publisher": {"@type": "Organization", "name": "日常的非常好奇", "url": "https://tooooodayistheday.com/"}}</script><!-- SEO-META-END --></head>
+<body>
+<main>
+<header><a href="index.html" aria-label="回到走廊">‹ <span>走廊</span></a><h1>芬蘭聖誕村</h1><button id="route">三站地圖</button><button id="mode">挑戰 60 秒</button></header>
+<section id="world" aria-label="可自由走動的立體找碴場景">
+<canvas id="sky"></canvas>
+<canvas id="view" tabindex="0" aria-label="拖曳轉頭，WASD 行走，方向鍵轉頭，空白鍵切換 A B，Enter 標記正中央"></canvas>
+<canvas id="fx"></canvas>
+<div id="status"><div><small id="stop"></small><h2 id="place"></h2></div><div class="score"><span id="count">0 / 5</span><time class="timer" id="clock" hidden>01:00</time><span id="lives">機會 5</span></div></div>
+<div id="load">點亮村子的燈火…</div>
+<div id="target" hidden></div>
+<div id="marks"></div>
+<div id="toast" role="status"></div>
+<button id="door" hidden></button>
+<button id="action" hidden></button>
+<div class="pad" id="stick" aria-label="拖動搖桿行走"><span>▲</span><i></i></div>
+<div class="compare"><button id="flip" aria-label="原地切換 A 和 B"><b>A</b><b>B</b></button><small>切換對照</small></div>
+</section>
+<footer><button id="home">回起點</button><span id="tips">拖曳轉頭，搖桿或 WASD 行走。切換 A / B，點出 5 處不同。</span><button id="hint">線索</button><button id="help" aria-label="玩法與重玩">玩法</button></footer>
+</main>
+<dialog id="map"><form method="dialog"><button aria-label="關閉">×</button></form><small>LAPLAND  /  冬夜特別篇</small><h2>今晚，想逛哪裡？</h2><div id="stops"></div><p>從任一站出發，走近發光的門就能前往下一站。每站各有五個不同。</p><a href="index.html">回到房間走廊</a></dialog>
+<dialog id="guide"><form method="dialog"><button aria-label="關閉">×</button></form><small>HOW TO PLAY</small><h2>同一個地方，兩種模樣</h2>
+<p>用左下搖桿走路，拖曳景物轉身或抬頭。按右下角切換 A、B，視角會留在原地。看到變化，點任一版本的物件。</p>
+<p>鍵盤用 WASD 移動、方向鍵轉頭、空白鍵切換，Enter 選取準星。按「線索」會帶你換到適合觀察的位置。</p>
+<p>想散步的話，靠近雪橇、郵局右側櫃檯和望遠鏡，還有一封信等你送。這個小任務不影響找碴的分數。</p>
+<p>自由漫遊不限時，在同一頁換站會保留沒找完的進度。限時挑戰每站 60 秒，第一次操作開始倒數，開啟選單也會計時，換站會重新挑戰。點錯五次或切換模式會重設當站。</p>
+<button id="again">重新開始這一站</button><a href="privacy.html">隱私權</a></dialog>
+<dialog id="finish"><small id="seal"></small><h2 id="result"></h2><p id="story"></p><button id="next"></button><button id="retry">再玩一次</button><a href="index.html">回到走廊</a></dialog>
+<noscript>請開啟 JavaScript 遊玩，或<a href="index.html">返回走廊</a>。</noscript>
+<script type="module" src="lapland/play.mjs"></script>
+</body></html>
