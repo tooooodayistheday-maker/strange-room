@@ -64,8 +64,13 @@
       "id": "針線日常 / 手作房間",
       "title": "針線日常 / 手作房間",
       "count": 1
+    },
+    {
+      "id": "鐵道旅行 / 寫實",
+      "title": "鐵道旅行 / 寫實",
+      "count": 1
     }
   ],
   "next_cursor": null,
-  "total": 13
+  "total": 14
 }

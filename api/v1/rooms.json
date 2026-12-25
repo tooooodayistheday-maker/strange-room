@@ -1,6 +1,21 @@
 {
   "data": [
     {
+      "id": "014",
+      "number": 14,
+      "title": "聖誕清晨的臥鋪車廂",
+      "summary": "一覺醒來，早餐送到了，火車卻開上了雲端。",
+      "category": "鐵道旅行 / 寫實",
+      "game_type": "spot_difference",
+      "target_count": 5,
+      "time_limit_seconds": 60,
+      "max_mistakes": 5,
+      "thumbnail_url": "https://room.tooooodayistheday.com/assets/sleeper-thumb.webp",
+      "url": "https://room.tooooodayistheday.com/level-014.html",
+      "published_date": "2026-12-25",
+      "updated_at": "2026-12-25T15:02:01+08:00"
+    },
+    {
       "id": "013",
       "number": 13,
       "title": "平安夜的包裝師閣樓",
@@ -197,5 +212,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 13
+  "total": 14
 }
