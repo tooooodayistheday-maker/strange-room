@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'assets'
 LEVELS = [('001', 'room', 'game.js'), ('002', 'student', 'level-002.js'),
           ('003', 'collector', 'level-003.js'),
-          ('005', 'shadow-charcoal', 'level-005.js'), ('006', 'anime-room', 'level-006.js'), ('007', 'observatory', 'level-007.js'), ('008', 'tailor', 'level-008.js'), ('009', 'block-room', 'level-009.js'), ('012', 'radio', 'level-012.js'), ('013', 'attic', 'level-013.js'), ('014', 'sleeper', 'level-014.js')]
+          ('005', 'shadow-charcoal', 'level-005.js'), ('006', 'anime-room', 'level-006.js'), ('007', 'observatory', 'level-007.js'), ('008', 'tailor', 'level-008.js'), ('009', 'block-room', 'level-009.js'), ('012', 'radio', 'level-012.js'), ('013', 'attic', 'level-013.js'), ('014', 'sleeper', 'level-014.js'), ('015', 'beacon', 'level-015.js')]
 
 def build():
     report = []

@@ -1,6 +1,21 @@
 {
   "data": [
     {
+      "id": "015",
+      "number": 15,
+      "title": "海底燈塔的值班室",
+      "summary": "值班簿才翻到第二頁，窗外的水母已經替我點亮了燈。",
+      "category": "海底奇想 / 寫實",
+      "game_type": "spot_difference",
+      "target_count": 5,
+      "time_limit_seconds": 60,
+      "max_mistakes": 5,
+      "thumbnail_url": "https://room.tooooodayistheday.com/assets/beacon-thumb.webp",
+      "url": "https://room.tooooodayistheday.com/level-015.html",
+      "published_date": "2026-12-26",
+      "updated_at": "2026-12-26T15:06:14+08:00"
+    },
+    {
       "id": "014",
       "number": 14,
       "title": "聖誕清晨的臥鋪車廂",
@@ -212,5 +227,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 14
+  "total": 15
 }
