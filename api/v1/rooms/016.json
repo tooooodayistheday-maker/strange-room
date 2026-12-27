@@ -1,0 +1,15 @@
+{
+  "id": "016",
+  "number": 16,
+  "title": "雲朵麵包房",
+  "summary": "才轉身拿個紙袋，剛出爐的麵包就飄得連貓都搆不著了。",
+  "category": "烘焙日常 / 寫實",
+  "game_type": "spot_difference",
+  "target_count": 5,
+  "time_limit_seconds": 60,
+  "max_mistakes": 5,
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/bakery-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-016.html",
+  "published_date": "2026-12-27",
+  "updated_at": "2026-12-27T15:05:10+08:00"
+}
