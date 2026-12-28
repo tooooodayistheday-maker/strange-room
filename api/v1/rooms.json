@@ -1,6 +1,21 @@
 {
   "data": [
     {
+      "id": "018",
+      "number": 18,
+      "title": "INFJ 的臥室",
+      "summary": "睡前把沒說出口的話寫進日記，翻回上一頁，竟然長出了一座森林。",
+      "category": "臥室日記 / 寫實",
+      "game_type": "spot_difference",
+      "target_count": 5,
+      "time_limit_seconds": 60,
+      "max_mistakes": 5,
+      "thumbnail_url": "https://room.tooooodayistheday.com/assets/diary-thumb.webp",
+      "url": "https://room.tooooodayistheday.com/level-018.html",
+      "published_date": "2026-12-29",
+      "updated_at": "2026-12-29T06:14:04+08:00"
+    },
+    {
       "id": "017",
       "number": 17,
       "title": "錦鯉漂浮的澡堂",
@@ -257,5 +272,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 17
+  "total": 18
 }
