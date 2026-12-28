@@ -1,6 +1,21 @@
 {
   "data": [
     {
+      "id": "017",
+      "number": 17,
+      "title": "錦鯉漂浮的澡堂",
+      "summary": "下班後想泡個熱水澡，一推門，錦鯉竟然游過了我的頭頂。",
+      "category": "泡湯奇想 / 寫實",
+      "game_type": "spot_difference",
+      "target_count": 5,
+      "time_limit_seconds": 60,
+      "max_mistakes": 5,
+      "thumbnail_url": "https://room.tooooodayistheday.com/assets/sento-thumb.webp",
+      "url": "https://room.tooooodayistheday.com/level-017.html",
+      "published_date": "2026-12-28",
+      "updated_at": "2026-12-28T15:09:56+08:00"
+    },
+    {
       "id": "016",
       "number": 16,
       "title": "雲朵麵包房",
@@ -242,5 +257,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 16
+  "total": 17
 }
