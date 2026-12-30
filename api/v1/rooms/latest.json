@@ -1,15 +1,15 @@
 {
-  "id": "018",
-  "number": 18,
-  "title": "INFJ 的臥室",
-  "summary": "睡前把沒說出口的話寫進日記，翻回上一頁，竟然長出了一座森林。",
-  "category": "臥室日記 / 寫實",
+  "id": "019",
+  "number": 19,
+  "title": "年末回顧｜Lo-fi House",
+  "summary": "戴上耳機，翻到那張港邊的夕陽，才想起那天的風把車票吹進了海裡。",
+  "category": "年末音樂 / 插畫",
   "game_type": "spot_difference",
   "target_count": 5,
   "time_limit_seconds": 60,
   "max_mistakes": 5,
-  "thumbnail_url": "https://room.tooooodayistheday.com/assets/diary-thumb.webp",
-  "url": "https://room.tooooodayistheday.com/level-018.html",
-  "published_date": "2026-12-29",
-  "updated_at": "2026-12-29T06:14:04+08:00"
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/yearbook-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-019.html",
+  "published_date": "2026-12-30",
+  "updated_at": "2026-12-30T15:11:50+08:00"
 }
