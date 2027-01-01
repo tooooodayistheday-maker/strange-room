@@ -1,0 +1,15 @@
+{
+  "id": "021",
+  "number": 21,
+  "title": "等待第一道曙光的房間",
+  "summary": "鬧鐘指著五點，阿里山的雲海剛鑲上一道金邊。",
+  "category": "山林日出 / 寫實",
+  "game_type": "spot_difference",
+  "target_count": 5,
+  "time_limit_seconds": 60,
+  "max_mistakes": 5,
+  "thumbnail_url": "https://room.tooooodayistheday.com/assets/firstlight-thumb.webp",
+  "url": "https://room.tooooodayistheday.com/level-021.html",
+  "published_date": "2027-01-01",
+  "updated_at": "2027-01-01T20:29:44+08:00"
+}
