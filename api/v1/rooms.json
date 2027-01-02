@@ -1,6 +1,21 @@
 {
   "data": [
     {
+      "id": "022",
+      "number": 22,
+      "title": "設計系畢製生的房間",
+      "summary": "桌面不夠用，畢製一路做到床尾，三版模型排在棉被上。",
+      "category": "畢製日常 / 寫實",
+      "game_type": "spot_difference",
+      "target_count": 5,
+      "time_limit_seconds": 60,
+      "max_mistakes": 5,
+      "thumbnail_url": "https://room.tooooodayistheday.com/assets/prototype-thumb.webp",
+      "url": "https://room.tooooodayistheday.com/level-022.html",
+      "published_date": "2027-01-02",
+      "updated_at": "2027-01-02T15:06:17+08:00"
+    },
+    {
       "id": "021",
       "number": 21,
       "title": "等待第一道曙光的房間",
@@ -317,5 +332,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 21
+  "total": 22
 }
